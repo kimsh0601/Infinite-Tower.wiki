@@ -1,4 +1,4 @@
-Welcome to the Infinite-Tower wiki!
+<h3>Welcome to the Infinite-Tower wiki!<h3>
 
 이곳은 무한의 탑 기획, 정보를 다루는 곳입니다!
 
