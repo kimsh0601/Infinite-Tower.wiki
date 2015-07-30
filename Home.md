@@ -12,4 +12,4 @@
 [주요 컨텐츠](https://github.com/kimsh0601/Infinite-Tower/wiki/%EC%A3%BC%EC%9A%94-%EC%BB%A8%ED%85%90%EC%B8%A0)<br/><br/>
 
 [개발 문서](https://docs.google.com/document/d/1ACKWuw-BJpW8-pw217g76uewvjsIgX4y0dw85hm4Pkg/edit?usp=sharing)<br/>
-[페이스북][https://www.facebook.com/Infintetower?fref=nf]
+[페이스북](https://www.facebook.com/Infintetower?fref=nf)
